@@ -73,21 +73,29 @@ https://github.com/lamegirlc/cmsc115_unit8lab1.git
 # Overall Reflection
 
 ## Which task was the easiest to fix? Why?
--
+- Task 1 was the easiest because I only needed to correct the return values and comparison operators.
 
 ## Which task was the most difficult? Why?
--
+- Task 2 was the most difficult because I had to understand why the loop was going outside the array bounds.
 
 ## How did Git help you track your progress through the debugging process?
--
+- Git allowed me to save each fix separately and keep track of the changes I made.
 
 ## Why is it important to make small, frequent commits when debugging code?
--
+- Small commits make it easier to identify changes and return to a previous version if something goes wrong.
 
 ## What did you learn about using JUnit tests to guide debugging?
--
+- I learned how to use failed tests to identify errors and verify that my corrections worked.
 
 ---
+
+# Commit 5: Final Reflection
+
+## What did you complete or update before making this final commit?
+- I completed all three debugging tasks and updated my README with my reflections.
+
+## Why is it useful to document your work after completing a programming task?
+- Documentation helps others understand what was changed, why it was changed, and how the problems were resolved.
 
 # Commit 5: Final Reflection
 
