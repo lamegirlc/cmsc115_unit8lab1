@@ -39,15 +39,16 @@ https://github.com/lamegirlc/cmsc115_unit8lab1.git
 # Commit 3: Task 2 (sumEvenNumbers)
 
 ## Which tests in Task2Test were failing before your fix?
--
+- All three tests failed: testSumEvenNumbers, testOddNumbers, and testEmpty.
 
 ## What was the issue in the code?
--
+- The loop went outside the array bounds, and the sum started at 1 instead of 0.
 
 ## What change did you make to fix it?
--
+- I changed the starting sum to 0 and changed the loop condition from <= to <.
 
 ## How did the tests help guide your fix?
+- The tests helped me identify the array indexing error. After correcting the code, all three tests passed.
 -
 
 ---
