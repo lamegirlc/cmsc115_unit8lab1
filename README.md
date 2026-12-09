@@ -97,10 +97,3 @@ https://github.com/lamegirlc/cmsc115_unit8lab1.git
 ## Why is it useful to document your work after completing a programming task?
 - Documentation helps others understand what was changed, why it was changed, and how the problems were resolved.
 
-# Commit 5: Final Reflection
-
-## What did you complete or update before making this final commit?
--
-
-## Why is it useful to document your work after completing a programming task?
--
