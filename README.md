@@ -56,16 +56,17 @@ https://github.com/lamegirlc/cmsc115_unit8lab1.git
 # Commit 4: Task 3 (sumRange)
 
 ## Which tests in Task3Test were failing before your fix?
--
+- testSumRangeReverseOrder failed.
 
 ## What was the issue in the code?
--
+- The loop did not run when the starting number was greater than the ending number.
 
 ## What change did you make to fix it?
--
+- I added an if statement to swap the starting and ending numbers when they were in reverse order.
 
 ## How did the tests help guide your fix?
--
+- The failed test showed that the method returned 0 instead of 15 when the numbers were reversed. After the fix, all tests passed.
+
 
 ---
 
